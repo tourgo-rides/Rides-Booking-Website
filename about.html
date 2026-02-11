@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | TourGoRides</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        accent: {
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans text-gray-800 antialiased bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Navigation (Same as index) -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-2 group">
+                        <div
+                            class="w-10 h-10 bg-brand-600 rounded-lg flex items-center justify-center text-white text-xl shadow-lg group-hover:bg-brand-700 transition-colors">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <span class="font-serif font-bold text-2xl text-gray-900 tracking-tight">TourGoRides</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-gray-600 hover:text-brand-600 font-medium transition-colors hover:border-b-2 hover:border-brand-200">Home</a>
+                    <a href="destinations.html"
+                        class="text-gray-600 hover:text-brand-600 font-medium transition-colors hover:border-b-2 hover:border-brand-200">Destinations</a>
+                    <a href="about.html" class="text-brand-600 font-medium border-b-2 border-brand-600">About Me</a>
+                    <a href="reviews.html"
+                        class="text-gray-600 hover:text-brand-600 font-medium transition-colors hover:border-b-2 hover:border-brand-200">Reviews</a>
+                    <a href="booking.html"
+                        class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-lg hover:shadow-brand-500/30 transform hover:-translate-y-0.5">
+                        Book a Ride
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-600 focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="index.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50">Home</a>
+                <a href="destinations.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50">Destinations</a>
+                <a href="about.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-brand-600 bg-brand-50">About Me</a>
+                <a href="reviews.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50">Reviews</a>
+                <a href="booking.html"
+                    class="block px-3 py-3 mt-4 text-center rounded-md text-base font-medium bg-brand-600 text-white hover:bg-brand-700 shadow-md">Book
+                    a Ride</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main
+        class="flex-grow pt-28 pb-16 bg-[url('https://images.unsplash.com/photo-1590615370585-690e5f209673?q=80&w=2000')] bg-cover bg-center bg-fixed relative">
+        <div class="absolute inset-0 bg-white/90 backdrop-blur-sm"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-600 font-semibold tracking-wide uppercase text-sm">Your Driver & Guide</span>
+                <h1 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mt-2">Nice to Meet You</h1>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="p-8 md:p-12 lg:p-16">
+                    <div class="max-w-4xl mx-auto">
+                        <h2 class="font-serif text-3xl font-bold text-gray-900 mb-6">Hello, I'm Pasindu</h2>
+                        <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                            I am a passionate traveler and a professional driver with over 5 years of experience guiding
+                            tourists across the beautiful island of Sri Lanka. My goal is to make your journey safe,
+                            comfortable, and unforgettable.
+                        </p>
+                        <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                            Driving a modern, eco-friendly hybrid Prius, I ensure a smooth ride while minimizing our
+                            environmental impact. I speak fluent English and can help you discover the best local food,
+                            hidden waterfalls, and cultural landmarks.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-brand-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-shield-halved text-brand-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900">Safety First</h4>
+                                    <p class="text-sm text-gray-500">Clean driving record and fully insured vehicle.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-brand-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-clock text-brand-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900">Punctual</h4>
+                                    <p class="text-sm text-gray-500">Always on time for pickups and tours.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-start">
+                            <a href="booking.html"
+                                class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-white bg-brand-600 hover:bg-brand-700 shadow-lg hover:shadow-brand-500/30 transition-all">
+                                Contact Me
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (Same as index) -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-brand-600 rounded flex items-center justify-center text-white">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <span class="font-serif font-bold text-xl">TourGoRides</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Your trusted partner for safe and memorable journeys across Sri Lanka. Experience the island
+                        with comfort and ease.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 transition-colors group">
+                            <i class="fa-brands fa-facebook-f text-gray-400 group-hover:text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 transition-colors group">
+                            <i class="fa-brands fa-instagram text-gray-400 group-hover:text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 transition-colors group">
+                            <i class="fa-brands fa-whatsapp text-gray-400 group-hover:text-white"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-white">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-brand-500 transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-brand-500 transition-colors">About Me</a></li>
+                        <li><a href="destinations.html" class="hover:text-brand-500 transition-colors">Destinations</a>
+                        </li>
+                        <li><a href="booking.html" class="hover:text-brand-500 transition-colors">Book a Ride</a></li>
+                        <li><a href="reviews.html" class="hover:text-brand-500 transition-colors">Reviews</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-white">Destinations</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Ella</a></li>
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Sigiriya</a></li>
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Kandy</a></li>
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Mirissa</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-white">Contact Info</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone mt-1 text-brand-500"></i>
+                            <span>+94 74 331 0050</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope mt-1 text-brand-500"></i>
+                            <span>tourgorides@gmail.com</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-brand-500"></i>
+                            <span>Colombo, Sri Lanka</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>&copy; 2026 TourGoRides. All rights reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart text-red-500"></i> in Sri Lanka</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

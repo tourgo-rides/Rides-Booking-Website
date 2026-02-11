@@ -1,0 +1,41 @@
+Project Name: TourGoRides – Sri Lanka Tourism & Local Hire
+Description / Goal:
+Create a multi-page responsive website for TourGoRides, a tourism and local car hire service in Sri Lanka. The website should allow users to:
+View tourism destinations in Sri Lanka with images
+Book rides car for tours or local trips
+Read about the driver (you) including safety, experience, and contact information
+Submit reviews or ratings for the service
+Pages to Include:
+Home Page:
+Hero section with beautiful Sri Lankan tourism images
+Short introduction about TourGoRides
+“Book Now” button linking to booking page
+About Me Page:
+Information about yourself, safe driving, experience, contact info
+Booking Page:
+Form for customers: Name(PASINDU SUREN), Email(tourgorides@gmail.com), Phone(0743310050), Pickup, Drop-off, Date & Time
+Submit button (no backend, just a front-end simulation)
+Destinations Page:
+Showcase Sri Lankan tourism places with images
+Grid layout with Tailwind cards. add actually image in sri lankan places ELLA ,SIGIRIYA,KANDY,BADULLA,MIRISSA ,TRINCOMALEE BEACH, POLONNARUWA ETC. 
+add Sri Lankan image for about background
+Reviews Page:
+Allow customers to submit reviews with Name, Rating, and Message
+Display submitted reviews dynamically using JS (local storage can be used)
+Features & Tech Stack:
+HTML + CSS + JavaScript + Tailwind CSS
+Fully responsive design for mobile, tablet, and desktop
+Interactive navigation menu with smooth scrolling
+Use images: Sri Lankan tourism places and a Prius car
+Customer review form stored in local storage
+Simple animations (hover effects, transitions with Tailwind)
+No backend or Node.js required
+Style / Theme:
+Bright, tourism-friendly colors (greens, blues, warm tones)
+Modern and clean design
+Tailwind for layout, buttons, forms, and cards
+Extras (Optional):
+Hero carousel of Sri Lanka tourism images on home page
+Smooth scroll to sections
+Responsive nav menu toggle for mobile
+Review Changes
